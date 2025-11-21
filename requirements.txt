@@ -1,0 +1,30 @@
+# متطلبات تطبيق تحليل البنك الدولي
+# World Bank Analysis Application Requirements
+
+# Core
+streamlit>=1.28.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# World Bank Data
+wbdata>=1.0.0
+
+# Gemini AI
+google-genai>=0.3.0
+
+# Visualization
+plotly>=5.17.0
+
+# Excel Support
+openpyxl>=3.1.0
+
+# Time Series Analysis (من الكود الأصلي)
+# Time Series Analysis (from original code)
+statsmodels>=0.14.0
+
+# Image Processing (من الكود الأصلي)
+# Image Processing (from original code)
+Pillow>=10.0.0
+
+# Additional utilities
+python-dateutil>=2.8.0
